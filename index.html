@@ -3,8 +3,17 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="color-scheme" content="dark" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" type="image/svg+xml" href="assets/brand/logo-mark.svg" />
     <title>顺手大匣 · 设计交付站</title>
+    <script>
+      try {
+        document.documentElement.dataset.uiTheme =
+          localStorage.getItem('ssdx.handoff.ui') === 'dark' ? 'dark' : 'light';
+      } catch {
+        document.documentElement.dataset.uiTheme = 'light';
+      }
+    </script>
     <style>
       @font-face {
         font-family: 'SSDX Xingshu';
